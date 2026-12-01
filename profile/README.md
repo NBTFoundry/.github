@@ -21,6 +21,10 @@
 </p>
 
 <p align="center">
+  <a href="https://nbtfoundry.github.io/beta.html"><img src="https://img.shields.io/badge/Beta_testers_wanted-Join_on_Google_Play-ff6a1a?style=for-the-badge&logo=googleplay&logoColor=white" alt="Beta testers wanted: join on Google Play" height="28"></a>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/NBTFoundry/.github/main/profile/assets/gauges-demo.webp" width="860" alt="Gauges on the iDrive screen: torque and power curves, wheel speeds, the gear and the xDrive torque split"><br>
   <sub>Gauges on the head unit's screen (simulated readings)</sub>
 </p>
@@ -51,6 +55,21 @@ the head unit must first be [coded for apps](https://nbtfoundry.github.io/instal
 [desktop installer 0.5.0](https://github.com/NBTFoundry/installer/releases/tag/v0.5.0)
 is a pre-release; the phone app is on Google Play in closed testing, open to anyone:
 [join the test](https://nbtfoundry.github.io/beta.html) or [build it from source](https://github.com/NBTFoundry/mobile-app).
+
+### Become a beta tester
+
+The phone app is in closed testing on Google Play, open to anyone with a Google
+account. Play makes it public only after its closed test: every tester counts.
+
+- **New versions first.** Turn on *Beta releases* in the phone app (More ›
+  Settings): NBT Manager and app betas arrive as soon as they are out.
+- **Easy to go back.** An app's *Versions* installs an older release, and a bad
+  update rolls back by itself.
+- **Your car counts.** Share the phone app's self test and logs, and say what
+  works in the [compatibility reports](https://github.com/orgs/NBTFoundry/discussions/2).
+  Supra owners: [help us test](https://github.com/orgs/NBTFoundry/discussions/1).
+
+**[Join the test](https://nbtfoundry.github.io/beta.html)**: three steps on Google Play.
 
 ### Applications
 
@@ -90,7 +109,7 @@ Android Auto, live gauges, fault codes, Doom and four console and arcade emulato
 
 ### Coming soon
 
-- **Public on Google Play.** The phone app for everyone. It is in [closed testing](https://nbtfoundry.github.io/beta.html) today.
+- **Public on Google Play.** The phone app for everyone. It is in closed testing today: [join the test](https://nbtfoundry.github.io/beta.html) to help it get there.
 - **iPhone.** The phone app for iPhone. Planned, with no date yet: it is for Android today.
 
 ### Support
