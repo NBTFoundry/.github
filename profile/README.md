@@ -48,7 +48,7 @@ tiles), in BMWs, MINIs and the Toyota GR Supra. On a Supra, and some other cars,
 the head unit must first be [coded for apps](https://nbtfoundry.github.io/install.html#coding).
 **Status:** early.
 [NBT Manager 0.18.1](https://github.com/NBTFoundry/manager/releases/tag/v0.18.1) is released, the
-[desktop installer 0.4.4](https://github.com/NBTFoundry/installer/releases/tag/v0.4.4)
+[desktop installer 0.5.0](https://github.com/NBTFoundry/installer/releases/tag/v0.5.0)
 is a pre-release; the phone app is on Google Play in closed testing, open to anyone:
 [join the test](https://nbtfoundry.github.io/beta.html) or [build it from source](https://github.com/NBTFoundry/mobile-app).
 
