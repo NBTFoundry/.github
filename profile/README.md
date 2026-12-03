@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nbtfoundry.github.io/beta.html"><img src="https://img.shields.io/badge/Beta_testers_wanted-Join_on_Google_Play-ff6a1a?style=for-the-badge&logo=googleplay&logoColor=white" alt="Beta testers wanted: join on Google Play" height="28"></a>
+  <a href="https://nbtfoundry.github.io/beta.html"><img src="https://img.shields.io/badge/Beta_testers_wanted-Android_and_iPhone-ff6a1a?style=for-the-badge" alt="Beta testers wanted: Android and iPhone" height="28"></a>
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@
 NBT Manager runs on the head unit and hosts applications: it gives them the
 screen, the iDrive controller, gamepads, the speakers and car data, and brings
 back the last good version when an update fails. Drivers install apps from a
-paired Android phone; developers write them in C++ with the SDK. Its screen
+paired phone, Android or iPhone; developers write them in C++ with the SDK. Its screen
 takes the car's look, as a BMW, a MINI or a Supra shows iDrive, and the phone
 app follows.
 
@@ -53,13 +53,14 @@ the head unit must first be [coded for apps](https://nbtfoundry.github.io/instal
 **Status:** early.
 [NBT Manager 0.19.2](https://github.com/NBTFoundry/manager/releases/tag/v0.19.2) is released, the
 [desktop installer 0.6.0](https://github.com/NBTFoundry/installer/releases/tag/v0.6.0)
-is a pre-release; the phone app is on Google Play in closed testing, open to anyone:
+is a pre-release; the phone app is in testing on Google Play and, for iPhone, on TestFlight, open to anyone:
 [join the test](https://nbtfoundry.github.io/beta.html) or [build it from source](https://github.com/NBTFoundry/mobile-app).
 
 ### Become a beta tester
 
-The phone app is in closed testing on Google Play, open to anyone with a Google
-account. Play makes it public only after its closed test: every tester counts.
+The phone app is in testing, open to anyone: on Android through Google Play,
+on iPhone through Apple's TestFlight. Google Play and the App Store come after
+the tests: every tester counts.
 
 - **New versions first.** Turn on *Beta releases* in the phone app (More ›
   Settings): NBT Manager and app betas arrive as soon as they are out.
@@ -69,7 +70,7 @@ account. Play makes it public only after its closed test: every tester counts.
   works in the [compatibility reports](https://github.com/orgs/NBTFoundry/discussions/2).
   Supra owners: [help us test](https://github.com/orgs/NBTFoundry/discussions/1).
 
-**[Join the test](https://nbtfoundry.github.io/beta.html)**: three steps on Google Play.
+**[Join the test](https://nbtfoundry.github.io/beta.html)**: three steps on Google Play or TestFlight.
 
 ### Applications
 
@@ -92,7 +93,7 @@ Android Auto, live gauges, fault codes, Doom and four console and arcade emulato
 | Repository | What it is |
 | --- | --- |
 | [manager](https://github.com/NBTFoundry/manager) | NBT Manager, on the head unit: the iDrive menu entry, signed installs and updates with rollback, the application bridge |
-| [mobile-app](https://github.com/NBTFoundry/mobile-app) | The Android app: pairing, the app catalog, installs, updates, settings, files and logs |
+| [mobile-app](https://github.com/NBTFoundry/mobile-app) | The phone app, Android and iPhone: pairing, the app catalog, installs, updates, settings, files and logs |
 | [installer](https://github.com/NBTFoundry/installer) | The desktop installer: puts NBT Manager on the car over the ENET cable |
 | [sdk](https://github.com/NBTFoundry/sdk) | The C++ SDK: display, audio, input, files, a front end and a libretro host for emulators |
 | [template](https://github.com/NBTFoundry/template), [examples](https://github.com/NBTFoundry/examples) | A bare application to start from; controls, settings and an LVGL interface |
@@ -109,8 +110,7 @@ Android Auto, live gauges, fault codes, Doom and four console and arcade emulato
 
 ### Coming soon
 
-- **Public on Google Play.** The phone app for everyone. It is in closed testing today: [join the test](https://nbtfoundry.github.io/beta.html) to help it get there.
-- **iPhone.** The phone app for iPhone. Planned, with no date yet: it is for Android today.
+- **On Google Play and the App Store.** The phone app for everyone. It is in testing today: [join the test](https://nbtfoundry.github.io/beta.html) to help it get there.
 
 ### Support
 
@@ -136,7 +136,8 @@ your own risk: it can affect the car's systems and its warranty.
 <sub>Not affiliated with or endorsed by BMW AG, Toyota Motor Corporation or any other
 trademark owner named here. BMW, MINI, iDrive and NBT are trademarks of BMW AG; Toyota and
 Supra of Toyota Motor Corporation; DOOM of id Software; Android, Android Auto and
-Google Play of Google LLC; QNX of BlackBerry Limited.</sub>
+Google Play of Google LLC; iPhone, App Store and TestFlight of Apple Inc.; QNX of
+BlackBerry Limited.</sub>
 
 ## License
 
