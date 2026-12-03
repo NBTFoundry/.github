@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nbtfoundry.github.io/beta.html"><img src="https://img.shields.io/badge/Beta_testers_wanted-Android_and_iPhone-ff6a1a?style=for-the-badge" alt="Beta testers wanted: Android and iPhone" height="28"></a>
+  <a href="https://nbtfoundry.github.io/beta.html"><img src="https://img.shields.io/badge/Beta_testers_wanted-Android_now%2C_iPhone_soon-ff6a1a?style=for-the-badge" alt="Beta testers wanted: Android now, iPhone soon" height="28"></a>
 </p>
 
 <p align="center">
@@ -53,14 +53,14 @@ the head unit must first be [coded for apps](https://nbtfoundry.github.io/instal
 **Status:** early.
 [NBT Manager 0.19.2](https://github.com/NBTFoundry/manager/releases/tag/v0.19.2) is released, the
 [desktop installer 0.6.0](https://github.com/NBTFoundry/installer/releases/tag/v0.6.0)
-is a pre-release; the phone app is in testing on Google Play and, for iPhone, on TestFlight, open to anyone:
+is a pre-release; the phone app is in testing on Google Play, open to anyone, and on TestFlight for iPhone in a few days:
 [join the test](https://nbtfoundry.github.io/beta.html) or [build it from source](https://github.com/NBTFoundry/mobile-app).
 
 ### Become a beta tester
 
 The phone app is in testing, open to anyone: on Android through Google Play,
-on iPhone through Apple's TestFlight. Google Play and the App Store come after
-the tests: every tester counts.
+on iPhone through Apple's TestFlight, which opens in a few days. Google Play and
+the App Store come after the tests: every tester counts.
 
 - **New versions first.** Turn on *Beta releases* in the phone app (More ›
   Settings): NBT Manager and app betas arrive as soon as they are out.
