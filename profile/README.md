@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nbtfoundry.github.io/beta.html"><img src="https://img.shields.io/badge/Beta_testers_wanted-Android_now%2C_iPhone_soon-ff6a1a?style=for-the-badge" alt="Beta testers wanted: Android now, iPhone soon" height="28"></a>
+  <a href="https://nbtfoundry.github.io/beta.html"><img src="https://img.shields.io/badge/Beta_testers_wanted-Android_and_iPhone-ff6a1a?style=for-the-badge" alt="Beta testers wanted: Android and iPhone" height="28"></a>
 </p>
 
 <p align="center">
