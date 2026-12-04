@@ -1,0 +1,40 @@
+# SPDX-License-Identifier: MPL-2.0
+name: Problem in the car
+description: Something in NBT Manager or an app does not work in your car.
+labels: [car-report]
+body:
+  - type: input
+    id: car
+    attributes:
+      label: Car
+      description: Model, year and market.
+      placeholder: F31 2017, Europe
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Head unit software
+      description: "The phone app: Car › Self test, row Head unit › software build. Or a crash report's Firmware line. Builds differ between cars, so this matters."
+      placeholder: NBTevo_Y21432J
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: NBT Manager, the app and the phone app.
+      placeholder: Manager 0.26.0, Android Auto 0.4.0, phone app 0.6.4
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: selftest
+    attributes:
+      label: Self test report
+      description: Optional. Car › Self test › Share, pasted here.
+      render: text
