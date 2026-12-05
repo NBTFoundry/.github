@@ -43,7 +43,8 @@
 NBT Manager runs on the head unit and hosts applications: it gives them the
 screen, the iDrive controller, gamepads, the speakers and car data, and brings
 back the last good version when an update fails. Drivers install apps from a
-paired phone, Android or iPhone; developers write them in C++ with the SDK. Its screen
+paired phone, Android or iPhone, over the car's Wi-Fi or, on Android, a USB cable
+(beta); developers write them in C++ with the SDK. Its screen
 takes the car's look, as a BMW, a MINI or a Supra shows iDrive, and the phone
 app follows.
 
@@ -104,7 +105,7 @@ Android Auto, live gauges, fault codes, Doom and four console and arcade emulato
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NBTFoundry/.github/main/profile/assets/pieces-dark.png">
     <img src="https://raw.githubusercontent.com/NBTFoundry/.github/main/profile/assets/pieces-light.png" width="860"
-         alt="The phone app (signed packages over Wi-Fi) and the desktop installer (SSH over ENET) reach NBT Manager on the head unit, driven by iDrive's menu and controller; NBT Manager gives the applications, built with the SDK and the NBT toolchain, the screen, input, audio, files and settings">
+         alt="The phone app (signed packages over Wi-Fi or USB) and the desktop installer (SSH over ENET) reach NBT Manager on the head unit, driven by iDrive's menu and controller; NBT Manager gives the applications, built with the SDK and the NBT toolchain, the screen, input, audio, files and settings">
   </picture>
 </p>
 
