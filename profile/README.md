@@ -17,7 +17,8 @@
   <a href="https://nbtfoundry.github.io/#car">Will it work on my car?</a> ·
   <a href="https://nbtfoundry.github.io/#start">Get started</a> ·
   <a href="https://nbtfoundry.github.io/#faq">FAQ</a> ·
-  <a href="https://github.com/orgs/NBTFoundry/discussions">Discussions</a>
+  <a href="https://github.com/orgs/NBTFoundry/discussions">Discussions</a> ·
+  <a href="https://discord.gg/tYKTaZn9wB">Join Discord</a>
 </p>
 
 <p align="center">
