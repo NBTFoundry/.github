@@ -22,7 +22,8 @@
 </p>
 
 <p align="center">
-  <a href="https://nbtfoundry.github.io/beta.html"><img src="https://img.shields.io/badge/Beta_testers_wanted-Join_the_test-ff6a1a?style=for-the-badge" alt="Beta testers wanted: join the test" height="28"></a>
+  <a href="https://play.google.com/store/apps/details?id=org.nbtfoundry.manager"><img src="https://img.shields.io/badge/Google_Play-Get_the_app-1c69d4?style=for-the-badge&amp;logo=googleplay&amp;logoColor=white" alt="Get the app on Google Play" height="28"></a>
+  <a href="https://apps.apple.com/app/id6842500882"><img src="https://img.shields.io/badge/App_Store-Get_the_app-1c69d4?style=for-the-badge&amp;logo=appstore&amp;logoColor=white" alt="Get the app on the App Store" height="28"></a>
 </p>
 
 <p align="center">
@@ -55,14 +56,13 @@ the head unit must first be [coded for apps](https://nbtfoundry.github.io/instal
 **Status:** early.
 [NBT Manager 0.26.0](https://github.com/NBTFoundry/manager/releases/tag/v0.26.0) and the
 [desktop installer 0.9.0](https://github.com/NBTFoundry/installer/releases/tag/v0.9.0)
-are released; the phone app is in testing on Google Play and, for iPhone, on TestFlight, open to anyone:
-[join the test](https://nbtfoundry.github.io/beta.html) or [build it from source](https://github.com/NBTFoundry/mobile-app).
+are released; the phone app is free on [Google Play](https://play.google.com/store/apps/details?id=org.nbtfoundry.manager)
+and the [App Store](https://apps.apple.com/app/id6842500882), or [build it from source](https://github.com/NBTFoundry/mobile-app).
 
 ### Become a beta tester
 
-The phone app is in testing, open to anyone: on Android through Google Play,
-on iPhone through Apple's TestFlight. Google Play and
-the App Store come after the tests: every tester counts.
+Get new versions first and tell us how they run in your car, open to anyone:
+on Android through Google Play, on iPhone through Apple's TestFlight.
 
 - **New versions first.** Turn on *Beta releases* in the phone app (More ›
   Settings): NBT Manager and app betas arrive as soon as they are out.
@@ -109,10 +109,6 @@ Android Auto, live gauges, fault codes, Doom and four console and arcade emulato
          alt="The phone app (signed packages over Wi-Fi or USB) and the desktop installer (SSH over ENET) reach NBT Manager on the head unit, driven by iDrive's menu and controller; NBT Manager gives the applications, built with the SDK and the NBT toolchain, the screen, input, audio, files and settings">
   </picture>
 </p>
-
-### Coming soon
-
-- **On Google Play and the App Store.** The phone app for everyone. It is in testing today: [join the test](https://nbtfoundry.github.io/beta.html) to help it get there.
 
 ### Support
 
